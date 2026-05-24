@@ -1,0 +1,34 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+ENV/
+pyvenv.cfg
+
+# Python bytecode and caches
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local environment configuration and secrets
+.env
+
+# User-specific IDE configurations
+.vscode/
+.idea/
+
+# OS-specific files
+Thumbs.db
+.DS_Store
+
+# Large or generated application exports/data
+*.csv
+*.xlsx
+*.log
+
+# Face recognition models/weights or large runtime temp files
+*.pt
+*.pth
+data/known_faces/test_user/
+data/known_faces/quarantine/
